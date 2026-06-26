@@ -1,0 +1,56 @@
+{
+  "user_query": "Bluetooth headphones with high rating",
+  "all_chunks_created": {
+    "chunk1": "Product: boAt Airdopes 141 Bluetooth Truly Wireless in Ear Earbuds with mic, 42H Playtime, Beast Mode(Low Latency Upto 80ms) for Gaming, ENx Tech, ASAP Charge, IWP, IPX4 Water Resistance (Bold Black) Category: Electronics Price: ₹1,499 Rating: 3.9 Discount: 67%",
+    "chunk2": "Product: Noise Buds Vs104 Bluetooth Truly Wireless in Ear Earbuds with Mic, 30-Hours of Playtime, Instacharge, 13Mm Driver and Hyper Sync (Charcoal Black) Category: Electronics Price: ₹1,299 Rating: 3.9 Discount: 63%",
+    "chunk3": "Product: Boult Audio Airbass Propods X TWS Bluetooth Truly Wireless in Ear Earbuds with Mic, 32H Playtime, Fast Charging Type-C, Ipx5 Water Resistant, Touch Controls and Voice Assistant (Red) Category: Electronics Price: ₹1,099 Rating: 3.5 Discount: 82%",
+    "chunk4": "Product: boAt Rockerz 370 On Ear Bluetooth Headphones with Upto 12 Hours Playtime, Cozy Padded Earcups and Bluetooth v5.0, with Mic (Buoyant Black) Category: Electronics Price: ₹1,199 Rating: 4.0 Discount: 52%",
+    "chunk5": "Product: Boult Audio Probass Curve Bluetooth Wireless in Ear Earphones with Mic with Ipx5 Water Resistant, 12H Battery Life & Extra Bass (Black) Category: Electronics Price: ₹899 Rating: 3.8 Discount: 80%"
+  },
+  "retrieved_chunks": {
+    "retrieved_chunk1": "Product: boAt Airdopes 141 Bluetooth Truly Wireless in Ear Earbuds with mic, 42H Playtime, Beast Mode(Low Latency Upto 80ms) for Gaming, ENx Tech, ASAP Charge, IWP, IPX4 Water Resistance (Bold Black) Category: Electronics Price: ₹1,499 Rating: 3.9 Discount: 67%",
+    "retrieved_chunk2": "Product: Noise Buds Vs104 Bluetooth Truly Wireless in Ear Earbuds with Mic, 30-Hours of Playtime, Instacharge, 13Mm Driver and Hyper Sync (Charcoal Black) Category: Electronics Price: ₹1,299 Rating: 3.9 Discount: 63%",
+    "retrieved_chunk3": "Product: Boult Audio Airbass Propods X TWS Bluetooth Truly Wireless in Ear Earbuds with Mic, 32H Playtime, Fast Charging Type-C, Ipx5 Water Resistant, Touch Controls and Voice Assistant (Red) Category: Electronics Price: ₹1,099 Rating: 3.5 Discount: 82%",
+    "retrieved_chunk4": "Product: boAt Rockerz 370 On Ear Bluetooth Headphones with Upto 12 Hours Playtime, Cozy Padded Earcups and Bluetooth v5.0, with Mic (Buoyant Black) Category: Electronics Price: ₹1,199 Rating: 4.0 Discount: 52%",
+    "retrieved_chunk5": "Product: Boult Audio Probass Curve Bluetooth Wireless in Ear Earphones with Mic with Ipx5 Water Resistant, 12H Battery Life & Extra Bass (Black) Category: Electronics Price: ₹899 Rating: 3.8 Discount: 80%"
+  },
+  "top_most_recommendation": {
+    "model_name": "tinyllama",
+    "product_name": "boAt Airdopes 141 Bluetooth Truly Wireless in Ear Earbuds with mic, 42H Playtime, Beast Mode(Low Latency Upto 80ms) for Gaming, ENx Tech, ASAP Charge, IWP, IPX4 Water Resistance (Bold Black)",
+    "category": "Electronics|Headphones,Earbuds&Accessories|Headphones|In-Ear",
+    "price": "₹1,499",
+    "rating": "3.9",
+    "discount": "67%",
+    "score": 100
+  },
+  "total_suggestions": 3,
+  "all_ranked_suggestions": [
+    {
+      "model_name": "tinyllama",
+      "product_name": "boAt Airdopes 141 Bluetooth Truly Wireless in Ear Earbuds with mic, 42H Playtime, Beast Mode(Low Latency Upto 80ms) for Gaming, ENx Tech, ASAP Charge, IWP, IPX4 Water Resistance (Bold Black)",
+      "category": "Electronics|Headphones,Earbuds&Accessories|Headphones|In-Ear",
+      "price": "₹1,499",
+      "rating": "3.9",
+      "discount": "67%",
+      "score": 100
+    },
+    {
+      "model_name": "qwen2.5:0.5b",
+      "product_name": "Noise Buds Vs104 Bluetooth Truly Wireless in Ear Earbuds with Mic, 30-Hours of Playtime, Instacharge, 13Mm Driver and Hyper Sync (Charcoal Black)",
+      "category": "Electronics|Headphones,Earbuds&Accessories|Headphones|In-Ear",
+      "price": "₹1,299",
+      "rating": "3.9",
+      "discount": "63%",
+      "score": 95
+    },
+    {
+      "model_name": "smollm2:360m",
+      "product_name": "Boult Audio Airbass Propods X TWS Bluetooth Truly Wireless in Ear Earbuds with Mic, 32H Playtime, Fast Charging Type-C, Ipx5 Water Resistant, Touch Controls and Voice Assistant (Red)",
+      "category": "Electronics|Headphones,Earbuds&Accessories|Headphones|In-Ear",
+      "price": "₹1,099",
+      "rating": "3.5",
+      "discount": "82%",
+      "score": 5
+    }
+  ]
+}
